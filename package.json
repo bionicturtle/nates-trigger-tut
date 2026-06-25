@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.106.0",
+    "@trigger.dev/sdk": "4.4.6",
+    "fast-xml-parser": "^5.9.3",
+    "resend": "^6.14.0",
+    "youtube-caption-extractor": "^1.10.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@trigger.dev/build": "4.4.6",
+    "typescript": "^5.9.3"
+  }
+}
